@@ -1,0 +1,4 @@
+approach,second_build_usd,second_build_wall_s,what_it_gives,needed_to_reproduce
+A1 both pipelines merged,4.135,3008,"byte-identical graph: graph hash equal, entity and edge Jaccard 1.0, 0 of 6,119 passages differ",bundle sha + engine pin; no re-run
+A3 HippoRAG OpenIE,1.285,21684-47160,"a different graph: distinct triple Jaccard 0.549; per-passage triple Jaccard mean 0.621; 1,528 of 6,119 passages with an identical triple set; distinct entity Jaccard 0.944; distinct predicate Jaccard 0.535 (two full builds, every passage)",store the graph itself; a re-run differs
+dense only,0.0,0,no graph,encoder revision

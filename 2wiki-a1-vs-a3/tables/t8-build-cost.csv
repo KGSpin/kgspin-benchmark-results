@@ -1,0 +1,8 @@
+approach,price_point,build_usd_corpus,build_usd_per_1000_passages,build_usd_corpus_right_sized,build_usd_per_1000_right_sized,right_size_basis,latency_s_per_passage_host,latency_s_per_passage_modal,native,latency_s_per_passage_llm,price_source
+A1 discovery_deep only,Modal CPU list (billed: 4 cores + 16 GiB),2.005,0.3277,0.645,0.1054,"1.47 cores used, 4.06 GiB peak (host)",1.316,3.72,14.88 billed core-s/passage; host 1.929 CPU-s/passage,,
+A1 fan_out_deep only,Modal CPU list (billed: 4 cores + 16 GiB),2.08,0.3399,0.693,0.1132,"1.49 cores used, 4.4 GiB peak (host)",1.577,3.86,15.43 billed core-s/passage; host 2.351 CPU-s/passage,,
+A1 both pipelines merged,Modal CPU list (billed: 4 cores + 16 GiB),4.085,0.6676,1.338,0.2186,sum of the two pipelines,2.893,7.58,"both pipelines, one after the other per passage",,
+A3 HippoRAG OpenIE,DeepInfra fp8 (as run): 0.1 / 0.32 USD per M tokens,1.285,0.2101,,,n/a (per token),,,5759238 prompt + 2216839 completion tokens,21.26,pins.yaml / t2; as billed
+A3 HippoRAG OpenIE,CoreWeave fp16 (recorded): 0.71 / 0.71 USD per M tokens,5.663,0.9255,,,n/a (per token),,,5759238 prompt + 2216839 completion tokens,21.26,t2 fact-filter endpoint price
+A3 HippoRAG OpenIE,Anthropic Claude Opus 5.5 (frontier): 4.0 / 20.0 USD per M tokens,67.374,11.0106,,,n/a (per token),,,5759238 prompt + 2216839 completion tokens,21.26,"Anthropic API list price, platform.claude.com/docs/en/about-claude/pricing; table cached 2026-11-03, read 2026-12-02"
+A3 HippoRAG OpenIE,Anthropic Claude Fable 5.2 (most capable): 8.0 / 40.0 USD per M tokens,134.747,22.0212,,,n/a (per token),,,5759238 prompt + 2216839 completion tokens,21.26,same source and date

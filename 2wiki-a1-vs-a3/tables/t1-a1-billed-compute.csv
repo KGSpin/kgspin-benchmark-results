@@ -1,0 +1,5 @@
+pipeline,run,passages,container_s,billed_usd,billed_core_s,billed_gib_s,billed_core_s_per_passage,steady_core_s_per_passage_lo,steady_core_s_per_passage_hi,steady_usd_lo,steady_usd_hi,model_load_core_s_lo,model_load_core_s_hi,model_load_usd_lo,model_load_usd_hi,startup_idle_core_s,startup_idle_usd,overhead_share_lo,overhead_share_hi
+discovery_deep,run-1,6119,22757.9,2.005,91032,364126,14.88,14.04,14.28,1.893,1.925,1924,3384,0.042,0.075,1724,0.038,0.04,0.056
+discovery_deep,run-2,6119,20604.3,1.815,82417,329669,13.47,12.68,12.9,1.709,1.739,1856,3200,0.041,0.07,1612,0.036,0.042,0.058
+fan_out_deep,run-1,6119,23606.7,2.08,94427,377707,15.43,14.85,14.85,2.001,2.001,1952,1952,0.043,0.043,1637,0.036,0.038,0.038
+fan_out_deep,run-2,6119,26334.7,2.32,105339,421355,17.22,16.63,16.63,2.242,2.242,1972,1972,0.043,0.043,1582,0.035,0.034,0.034

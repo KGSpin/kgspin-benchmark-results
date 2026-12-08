@@ -1,0 +1,21 @@
+scope,class,passages,hops,A1_top5,A3_top5,lost,won,share_of_unlinked,A1_top5_pct,A3_top5_pct,net_lost
+non_temporal_578,linked,221,222,174,160,15,29,,78.7,72.4,-14
+non_temporal_578,a_name,119,119,76,96,22,2,0.419,63.9,80.7,20
+non_temporal_578,b1_same_sentence,86,86,53,69,19,3,0.303,61.6,80.2,16
+non_temporal_578,b2_cross_sentence,66,66,25,43,19,1,0.232,37.9,65.2,18
+non_temporal_578,b3_not_in_text,13,13,8,12,4,0,0.046,61.5,92.3,4
+non_temporal_578,c_not_in_schema,0,0,0,0,0,0,0.0,,,0
+non_temporal_578,not_a_second_hop (first-hop or unpaired),723,0,703,712,12,3,,97.2,98.5,9
+all_1000,linked,472,473,344,319,41,66,,72.9,67.6,-25
+all_1000,a_name,237,237,123,182,63,4,0.499,51.9,76.8,59
+all_1000,b1_same_sentence,124,124,64,102,41,3,0.261,51.6,82.3,38
+all_1000,b2_cross_sentence,92,92,34,62,30,2,0.194,37.0,67.4,28
+all_1000,b3_not_in_text,22,22,8,17,9,0,0.046,36.4,77.3,9
+all_1000,c_not_in_schema,0,0,0,0,0,0,0.0,,,0
+all_1000,not_a_second_hop (first-hop or unpaired),1523,0,1497,1507,13,3,,98.3,98.9,10
+tuning_v8b,linked,,163,,,,,,,,
+tuning_v8b,a_name,,150,,,,,,,,
+tuning_v8b,b1_same_sentence,,88,,,,,,,,
+tuning_v8b,b2_cross_sentence,,53,,,,,,,,
+tuning_v8b,b3_not_in_text,,7,,,,,,,,
+tuning_v8b,c_not_in_schema,,0,,,,,,,,

@@ -1,0 +1,68 @@
+{
+ "what": "agentic_flash extraction of HippoRAG 2's 6,119-passage 2WikiMultiHopQA corpus, held to the v8b-sr schema; one run",
+ "status": "COMPLETE",
+ "engine": "kgspin-core f11eec0b, run from its public export tree; the public release is made from 9f2eea94",
+ "engine_note": "added after the run: the public release is now kgspin-core v0.3.0, which adds a fix on the agentic path; this run is not shown to reproduce under it (METHODOLOGY.md)",
+ "runner": "scripts/spec/run_v63_extract.py",
+ "runner_sha256_in_the_tree_run": "093106072616732aaca6d2483babff1eaafd663b9343fd35f2560e6b4546a0b4",
+ "bundle_sha256": "eec4d2becbb6837a97096ae062df1a12180dd68712884c76efcec028abe78fe5",
+ "flow": {
+  "name": "agentic_flash",
+  "version": "6.3.2",
+  "sha256": "8eee8d0e3dbb726e9318e36f901c7fe0b1a07a1e4ac35c2e377de701b3422744"
+ },
+ "genre": {
+  "name": "news_article",
+  "sha256": "afc228bb0dfd443fd47c72d7cbe805f3d0de0fd71c8d474f3fa5aa9119e7d654"
+ },
+ "model": "meta-llama/llama-3.3-70b-instruct",
+ "provider": "openrouter",
+ "provider_pin": "deepinfra/turbo (DeepInfra only, no fallbacks)",
+ "reasoning": "none",
+ "examples": "off (the bundle declares none)",
+ "spend_ceiling_usd": {
+  "extraction_and_fact_filter_together": 8.0
+ },
+ "passes": {
+  "first": {
+   "passages": 6119,
+   "rc": {
+    "0": 5984,
+    "2": 0,
+    "3": 0,
+    "4": 135,
+    "5": 0
+   },
+   "llm_calls": 6309,
+   "http_429": 321,
+   "usd": 4.040563,
+   "served_by": {
+    "DeepInfra": 6309
+   }
+  },
+  "second_no_subject": {
+   "passages": 135,
+   "rc": {
+    "0": 135,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "llm_calls": 137,
+   "http_429": 41,
+   "usd": 0.082106,
+   "served_by": {
+    "DeepInfra": 137
+   }
+  }
+ },
+ "refused_after_second_pass": 0,
+ "usd_total": 4.122669,
+ "replies_the_engine_could_not_read": {
+  "count": 111,
+  "of": 6446
+ },
+ "wall_time_h": 8.7,
+ "processes": "8 to 16 at once"
+}

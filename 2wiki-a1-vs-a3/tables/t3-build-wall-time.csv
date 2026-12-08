@@ -1,0 +1,6 @@
+approach,build_wall_s_unconstrained,build_wall_s_as_run,index_wall_s,how
+dense only,0,0,235,no graph
+A1 discovery_deep only,2545,2545,462,40 Modal shards; no rate limit
+A1 fan_out_deep only,1400,1400,462,40 Modal shards; no rate limit
+A1 both pipelines merged,2545,3945,462,as run the flows ran one after the other; unconstrained = side by side (80 containers)
+A3 HippoRAG OpenIE,21684,47160,952,"latency of successful calls / concurrency 6; as run, rate-limit refusals and back-off took about two-thirds"

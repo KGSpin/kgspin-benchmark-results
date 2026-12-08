@@ -1,0 +1,16 @@
+approach,passages,build_usd,index_usd,build_plus_index_usd,build_wall_h_same_parallelism
+dense only,6119,0.0,0.13,0.13,0.0
+dense only,100000,0.0,2.08,2.08,0.0
+dense only,1000000,0.0,20.83,20.83,0.0
+A1 discovery_deep only,6119,2.0,0.25,2.26,0.7
+A1 discovery_deep only,100000,32.77,4.09,36.86,11.6
+A1 discovery_deep only,1000000,327.67,40.94,368.6,115.5
+A1 fan_out_deep only,6119,2.08,0.25,2.33,0.4
+A1 fan_out_deep only,100000,33.99,4.09,38.09,6.4
+A1 fan_out_deep only,1000000,339.92,40.94,380.86,63.6
+A1 both pipelines merged,6119,4.08,0.25,4.34,0.7
+A1 both pipelines merged,100000,66.76,4.09,70.85,11.6
+A1 both pipelines merged,1000000,667.59,40.94,708.53,115.5
+A3 HippoRAG OpenIE,6119,1.29,0.52,1.8,6.0
+A3 HippoRAG OpenIE,100000,21.01,8.43,29.44,98.4
+A3 HippoRAG OpenIE,1000000,210.05,84.32,294.37,984.4

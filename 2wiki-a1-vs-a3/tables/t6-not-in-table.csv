@@ -1,0 +1,8 @@
+item,usd,why_not_in_table,source
+"fitting our bundle (one time), LLM USD",6.41,"one-time, per domain, not per corpus",
+"writing the answer key the bundle was fitted against (LLM-reasoned), and the first version of the bundle",,"one-time; not in that session's ledger, not measured here",
+A3 provider margin,,list price includes it; the provider's GPU cost is not exposed,
+"our host time (orchestration, merge, readout; the Mac's CPU)",,not metered; minutes per run,
+"A3 failed calls (24,697 HTTP 429)",0.0,unbilled; they cost wall time only (t3),
+Modal image builds and GPU container start-up (11 to 28 s per run),,"small, the same for every arm",
+QA reading (EM/F1),,retrieval only; not run,

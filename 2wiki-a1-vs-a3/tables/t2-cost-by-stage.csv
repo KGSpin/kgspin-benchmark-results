@@ -1,0 +1,6 @@
+approach,build_usd_corpus,build_usd_per_1000_passages,build_native,index_gpu_s,index_usd_corpus,index_usd_per_1000_passages,query_gpu_s_per_1000_q_as_run,query_gpu_s_compute_only,query_gpu_usd_per_1000_q,query_filter_llm_usd_per_1000_q,query_usd_per_1000_q,total_build_once_plus_1000_q_usd
+dense only,0.0,0.0,none,235,0.127,0.0208,20,20.0,0.011,0.0,0.011,0.138
+A1 discovery_deep only,2.005,0.3277,CPU: see t1 billed core-s,462,0.25,0.0409,822,53.6,0.445,2.056,2.501,4.757
+A1 fan_out_deep only,2.08,0.3399,CPU: see t1 billed core-s,462,0.25,0.0409,822,53.6,0.445,2.056,2.501,4.832
+A1 both pipelines merged,4.085,0.6676,CPU: see t1 billed core-s,462,0.25,0.0409,822,53.6,0.445,2.056,2.501,6.837
+A3 HippoRAG OpenIE,1.285,0.2101,5759238 prompt + 2216839 completion tokens,952,0.516,0.0843,822,121.4,0.445,2.066,2.511,4.313

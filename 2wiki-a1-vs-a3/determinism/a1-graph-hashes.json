@@ -1,0 +1,197 @@
+{
+ "what": "A1 graph determinism on the 6,119-passage 2Wiki corpus: graph hashes and set equality between two builds",
+ "bundle_sha256": "773125b1 (v8b)",
+ "engine_scored": "kgspin-core 5984914873a73afdb112a4553ff9f084e9320b94",
+ "engine_release": "kgspin-core c6f8c7cce47e31e154ee52d6cea68cebbfb1cad6",
+ "scored_build_run1_vs_run2": {
+  "discovery_deep": {
+   "passages": 6119,
+   "verdict": "identical",
+   "header_differences_allowed": [],
+   "header_differences": {},
+   "entities": {
+    "run1": 16605,
+    "run2": 16605,
+    "both": 16605,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "edges": {
+    "run1": 13464,
+    "run2": 13464,
+    "both": 13464,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "graph_hash_a": "1489d7de21a1798446a8f690c4a0e9f7799929f50cd8b6b8cd4fcd5c03efce23",
+   "graph_hash_b": "1489d7de21a1798446a8f690c4a0e9f7799929f50cd8b6b8cd4fcd5c03efce23",
+   "graph_hash_identical": true,
+   "passages_differing_strict": 0
+  },
+  "fan_out_deep": {
+   "passages": 6119,
+   "verdict": "identical",
+   "header_differences_allowed": [],
+   "header_differences": {},
+   "entities": {
+    "run1": 18203,
+    "run2": 18203,
+    "both": 18203,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "edges": {
+    "run1": 14494,
+    "run2": 14494,
+    "both": 14494,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "graph_hash_a": "d3db84cddc95f7294466e39edbeaf6a88f143c4e538c53d065b65c0fb719726e",
+   "graph_hash_b": "d3db84cddc95f7294466e39edbeaf6a88f143c4e538c53d065b65c0fb719726e",
+   "graph_hash_identical": true,
+   "passages_differing_strict": 0
+  },
+  "merged": {
+   "passages": 6119,
+   "verdict": "identical",
+   "header_differences_allowed": [],
+   "header_differences": {},
+   "entities": {
+    "run1": 22191,
+    "run2": 22191,
+    "both": 22191,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "edges": {
+    "run1": 18743,
+    "run2": 18743,
+    "both": 18743,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "graph_hash_a": "a86ebdf906ad0104628faec0ee0965f7d4721d83cb09872c0387c909ae00d7fa",
+   "graph_hash_b": "a86ebdf906ad0104628faec0ee0965f7d4721d83cb09872c0387c909ae00d7fa",
+   "graph_hash_identical": true,
+   "passages_differing_strict": 0
+  }
+ },
+ "release_rebuild_vs_scored": {
+  "discovery_deep": {
+   "passages": 6119,
+   "verdict": "identical",
+   "header_differences_allowed": [
+    "engine.core_sha",
+    "engine.export",
+    "engine.runner_sha256"
+   ],
+   "header_differences": {
+    "engine.core_sha": {
+     "run1": "5984914873a73afdb112a4553ff9f084e9320b94",
+     "run2": "c6f8c7cce47e31e154ee52d6cea68cebbfb1cad6"
+    },
+    "engine.export": {}
+   },
+   "entities": {
+    "run1": 16605,
+    "run2": 16605,
+    "both": 16605,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "edges": {
+    "run1": 13464,
+    "run2": 13464,
+    "both": 13464,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "graph_hash_a": "1489d7de21a1798446a8f690c4a0e9f7799929f50cd8b6b8cd4fcd5c03efce23",
+   "graph_hash_b": "1489d7de21a1798446a8f690c4a0e9f7799929f50cd8b6b8cd4fcd5c03efce23",
+   "graph_hash_identical": true,
+   "passages_differing_strict": 0
+  },
+  "fan_out_deep": {
+   "passages": 6119,
+   "verdict": "identical",
+   "header_differences_allowed": [
+    "engine.core_sha",
+    "engine.export",
+    "engine.runner_sha256"
+   ],
+   "header_differences": {
+    "engine.core_sha": {
+     "run1": "5984914873a73afdb112a4553ff9f084e9320b94",
+     "run2": "c6f8c7cce47e31e154ee52d6cea68cebbfb1cad6"
+    },
+    "engine.export": {}
+   },
+   "entities": {
+    "run1": 18203,
+    "run2": 18203,
+    "both": 18203,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "edges": {
+    "run1": 14494,
+    "run2": 14494,
+    "both": 14494,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "graph_hash_a": "d3db84cddc95f7294466e39edbeaf6a88f143c4e538c53d065b65c0fb719726e",
+   "graph_hash_b": "d3db84cddc95f7294466e39edbeaf6a88f143c4e538c53d065b65c0fb719726e",
+   "graph_hash_identical": true,
+   "passages_differing_strict": 0
+  },
+  "merged": {
+   "passages": 6119,
+   "verdict": "identical",
+   "header_differences_allowed": [
+    "engine.core_sha",
+    "engine.export",
+    "engine.runner_sha256"
+   ],
+   "header_differences": {
+    "engine.core_sha": {
+     "run1": "5984914873a73afdb112a4553ff9f084e9320b94",
+     "run2": "c6f8c7cce47e31e154ee52d6cea68cebbfb1cad6"
+    },
+    "engine.export": {}
+   },
+   "entities": {
+    "run1": 22191,
+    "run2": 22191,
+    "both": 22191,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "edges": {
+    "run1": 18743,
+    "run2": 18743,
+    "both": 18743,
+    "only_run1": 0,
+    "only_run2": 0,
+    "jaccard": 1.0
+   },
+   "graph_hash_a": "a86ebdf906ad0104628faec0ee0965f7d4721d83cb09872c0387c909ae00d7fa",
+   "graph_hash_b": "a86ebdf906ad0104628faec0ee0965f7d4721d83cb09872c0387c909ae00d7fa",
+   "graph_hash_identical": true,
+   "passages_differing_strict": 0
+  }
+ },
+ "openie_input_sha256_scored_and_release": "f02e74418c8ced15f58d408f4bc26709fa9d40ecc816b9cc3e6e9c775cb75ac3"
+}
