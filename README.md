@@ -1,9 +1,36 @@
 # kgspin-benchmark-results
 
-Results of the kgspin benchmarks: method, the bundles used, the feature variants, the numbers, and how to read them.
+Results of the KGSpin benchmarks: the method, the numbers and how to read them, the scripts to rebuild them, and one
+published graph. The bundles the runs used are in the `examples/` folder of kgspin-blueprint
+(<https://github.com/kgspin/kgspin-blueprint>): the earlier configuration's byte for byte, and a recompile of the one
+the other rows used (`2wiki-a1-vs-a3/REPRODUCE.md`). Nothing in this repository is needed to build or fit a bundle.
 
-Nothing in this repo is needed to build or fit a bundle. It holds documentation, finished bundles, result tables
-and the configuration needed to load a published graph into a SurrealDB instance.
+## What is in this repository
+
+- `2wiki-a1-vs-a3/`: KGSpin deterministic's graph against HippoRAG 2's own LLM-built graph, on 2WikiMultihopQA
+  retrieval. The headline result.
+- `2wiki-llm-under-schema/`: the same test with KGSpin agentic's graph (an LLM held to the same schema), run once;
+  includes the published graph.
+
+**Where to start:** a folder's `RESULTS.md` (in `2wiki-llm-under-schema/`, its `README.md`), then `METHODOLOGY.md`.
+
+**The file names:**
+- `README.md`: the folder's summary, its headline numbers and what each file holds.
+- `RESULTS.md`: the numbers with their intervals, and how to read them.
+- `METHODOLOGY.md`: how each row was produced, for an outside reader to audit.
+- `REPRODUCE.md`: the steps to rebuild each row from public software and data.
+- `PROVING-RUN.md`: one run of the public retrieval and scoring code on the full headline row, which gave the
+  published figure.
+- `SMOKE.md`: every step of `REPRODUCE.md` on a small subset, to check that the steps run; its score is not a result.
+- `PLAN.md`: the plan for the LLM row, fixed before its run (a cleaned copy).
+- `design/`: the benchmark's design (the questions, the metric, the comparison system), with each document's sha256.
+- `tables/`: the CSV tables behind the cost, reproducibility and gap numbers.
+- `determinism/`: graph hashes from repeated builds of our deterministic graph (its earlier configuration).
+- `code/`: the scripts that convert a graph, run retrieval and score it, and the smoke test; in
+  `2wiki-llm-under-schema/`, the LLM row's runner.
+
+**Long documents:** the long-document (10-K) results shown in the talk are not published here yet. The demo in
+kgspin-examples includes a sample answer key for eight public 10-K filings, so you can score your own runs.
 
 **Licences:** code and text are Apache-2.0 (`LICENSE`; Copyright 2026 Pireno, LLC; credits in `NOTICE`). The
 published graph in `2wiki-llm-under-schema/graph/` is CC BY-SA 4.0 (its `LICENSE-graph.md`). Security: `SECURITY.md`.
