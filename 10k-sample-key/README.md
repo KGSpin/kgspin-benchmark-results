@@ -6,7 +6,7 @@ count comes from **one run** and varies from run to run.
 
 | Pipeline | Llama 3.3 70B (DeepInfra, fp8), one run | Llama 3.1 8B (DeepInfra, fp8), one run |
 |---|---|---|
-| KGSpin deterministic (no LLM) | 206 | 206 (no LLM) |
+| KGSpin deterministic (no LLM) | 207 | 207 (no LLM) |
 | KGSpin agentic | 166 | 31 |
 | HippoRAG 2, its predicates mapped onto the six relations (85 phrases) | 186 | 123 |
 
@@ -17,23 +17,26 @@ The counts for each filing, and the commands to repeat the 8B runs, are in kgspi
 
 KGSpin deterministic ran four deterministic flows: `discovery_deep`, `fan_out_deep`, `discovery_rapid` and
 `fan_out_rapid`. For each filing, the four graphs were combined into one. It used kgspin-core v0.3.0 and the finance
-example bundle v6.3.48, and found **206 facts under the right relation** (scored with `demo.py score --gold`, exact
+example bundle v6.3.48, and found **207 facts under the right relation** (scored with `demo.py score --gold`, exact
 names).
 
-Our talk showed 207, from the same graph: the same 3,179 edges. That figure came from a scorer that read the
-trademark sign in "Intel® Arc™" as a space, where `demo.py` reads it as the letters "TM".
+This is the figure our talk showed, from the same graph: the same 3,179 edges.
+
+*2026-12-12:* `demo.py` now drops trademark signs (™ ® ℠ © ℗) from names. It used to spell ™ out as the letters "TM",
+so "Intel® Arc™" became `intel arctm` and missed the key's "Intel Arc"; this page first showed 206 (INTC 45). Every
+other count on this page was rebuilt and scored again with the changed `demo.py`, and none moved.
 
 | Filing | Facts | Found |
 |---|---|---|
 | BC | 22 | 5 |
-| INTC | 100 | 45 |
+| INTC | 100 | 46 |
 | BWA | 26 | 17 |
 | FENC | 19 | 8 |
 | WDAY | 60 | 14 |
 | AXON | 167 | 90 |
 | ARES | 37 | 11 |
 | APGE | 65 | 16 |
-| **Total** | **496** | **206** |
+| **Total** | **496** | **207** |
 
 - **Your text will differ.** Your own copy of a filing's text will differ from ours. We have not measured how much
   this changes the count.
@@ -45,7 +48,7 @@ trademark sign in "Intel® Arc™" as a space, where `demo.py` reads it as the l
 ## How to read the table
 
 - **Matching rule.** A fact counts when an edge has the same relation and both names match after case and accent
-  folding, in either direction.
+  folding (trademark signs dropped), in either direction.
 - **In-sample.** KGSpin's bundle was fitted on these filings, and its agentic prompt examples come from them. KGSpin's
   scores on this key are in-sample.
 - **More than the model changed between the two columns.**
