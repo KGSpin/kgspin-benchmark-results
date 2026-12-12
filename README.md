@@ -11,6 +11,8 @@ the other rows used (`2wiki-a1-vs-a3/REPRODUCE.md`). Nothing in this repository 
   retrieval. The headline result.
 - `2wiki-llm-under-schema/`: the same test with KGSpin agentic's graph (an LLM held to the same schema), run once;
   includes the published graph.
+- `10k-sample-key/`: KGSpin deterministic, KGSpin agentic and HippoRAG 2 on eight public 10-K filings, scored against
+  the sample answer key in kgspin-examples; the LLM rows with two models, one run each.
 
 **Where to start:** a folder's `RESULTS.md` (in `2wiki-llm-under-schema/`, its `README.md`), then `METHODOLOGY.md`.
 
@@ -29,8 +31,8 @@ the other rows used (`2wiki-a1-vs-a3/REPRODUCE.md`). Nothing in this repository 
 - `code/`: the scripts that convert a graph, run retrieval and score it, and the smoke test; in
   `2wiki-llm-under-schema/`, the LLM row's runner.
 
-**Long documents:** the long-document (10-K) results shown in the talk are not published here yet. The demo in
-kgspin-examples includes a sample answer key for eight public 10-K filings, so you can score your own runs.
+**Long documents:** `10k-sample-key/` gives the long-document (10-K) results on the sample answer key in
+kgspin-examples (eight public filings, 496 facts). The talk's results on its own, larger key are not published here.
 
 **Licences:** code and text are Apache-2.0 (`LICENSE`; Copyright 2026 Pireno, LLC; credits in `NOTICE`). The
 published graph in `2wiki-llm-under-schema/graph/` is CC BY-SA 4.0 (its `LICENSE-graph.md`). Security: `SECURITY.md`.
