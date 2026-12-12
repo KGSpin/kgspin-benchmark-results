@@ -71,3 +71,48 @@ other count on this page was rebuilt and scored again with the changed `demo.py`
   |---|---|---|
   | HippoRAG 2 | 0.26 | 14–41 min |
   | KGSpin agentic | 0.25 | 1.7–3.2 h |
+
+## Time per filing (added 2026-12-12)
+
+Measured one filing at a time on one machine: a Mac mini, Apple M6, 12 cores, 24 GB. KGSpin deterministic was timed
+on 2026-12-12 with the same public code and bundle as the 207 run (kgspin-core `e9447a0f`, kgspin-blueprint
+`8d4dd02b`, kgspin-examples `ee1cd76b`). Per filing it ran the three public extract commands in turn; the first runs
+the two deep flows side by side. Its graphs were the same as the 207 run's. The LLM times come from the 8B runs'
+records; they depend on the provider's speed on the day, so tokens are given too.
+
+| Filing | KGSpin deterministic (no LLM) | HippoRAG 2, Llama 3.1 8B | KGSpin agentic, Llama 3.1 8B |
+|---|---|---|---|
+| ARES | 14.1 min | 41.3 min | 2.1 h |
+| AXON | 9.3 min | not recorded | 2.9 h |
+| FENC | 8.2 min | 32.1 min | 1.7 h |
+| INTC | 8.1 min | 31.8 min | 2.6 h |
+| APGE | 8.0 min | not recorded | 1.8 h |
+| BWA | 7.0 min | 27.5 min | 3.2 h |
+| BC | 5.3 min | not recorded | 2.5 h |
+| WDAY | 5.1 min | 13.8 min | 2.3 h |
+
+- Tokens per filing: KGSpin deterministic none; HippoRAG 2 0.6 to 1.7 million; KGSpin agentic 0.7 to 1.6 million.
+- KGSpin agentic's long times follow from Llama 3.1 8B's long replies, about 13,000 output tokens per call.
+
+## Precision on a sample (added 2026-12-12)
+
+The counts above are recall: facts in the key that a graph found. This check asks the other question: of the edges a
+graph holds, how many does their own sentence support?
+
+| Pipeline | Correct / judged | Precision |
+|---|---|---|
+| KGSpin deterministic (the 207 graphs) | 43 / 48 | about 90% |
+| HippoRAG 2, Llama 3.3 70B, predicates mapped | 13 / 47 | about 28% |
+| KGSpin agentic, Llama 3.3 70B | 12 / 47 | about 26% |
+
+- **Sample:** 50 edges per pipeline, drawn at random (seed 20261212) from that pipeline's graphs over the eight
+  filings, mixed together with the pipeline hidden.
+- **Judging:** each edge against its own source sentence only, by AI reviewers with a written rubric; 14 of their
+  "wrong" calls and every "ambiguous" call were re-checked in a second review. One judging pass. Ambiguous edges (2, 3 and 3)
+  are left out; counting them all right or all wrong moves any row by at most 4 points.
+- **Rules:** `offers` needs a named product, service or brand (drug candidates count, as in the key); direction
+  matters except for `competes_with`; members of one competitor list compete with each other, as in the key.
+- **Read as direction.** With 50 edges per pipeline, each figure is uncertain by about ±12 points.
+- Every edge, its sentence (cut at 700 characters), the verdict and the reason: `precision-sample-20261212.json`.
+- The most common error in both LLM pipelines: `offers` attached to things that are not offerings, such as an
+  accounting standard, a section of the filing or a debt issue.
