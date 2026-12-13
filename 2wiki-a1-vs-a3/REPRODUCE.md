@@ -9,6 +9,9 @@ from the public files (step 2).
 - **one NVIDIA GPU for step 4:** about 28 GB of GPU memory at peak; we used a 48 GB L40S;
 - **an OpenRouter key for the LLM calls,** or another OpenAI-compatible endpoint (see "Bring your own inference and
   compute").
+- **platforms:** tested on macOS (Apple silicon). On Linux, the install and quickstart are checked on Ubuntu in CI,
+  and parts of the pipeline have run on cloud Linux machines; full end-to-end runs on Linux are untested. Windows is
+  untested. Both should work.
 
 **The smoke test:** `code/smoke/smoke.sh` runs every step below on 60 passages and 20 questions, outside the main set.
 `SMOKE.md` lists what it found and what it cost.
