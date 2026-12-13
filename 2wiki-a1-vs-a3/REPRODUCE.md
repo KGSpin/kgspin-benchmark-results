@@ -9,9 +9,8 @@ from the public files (step 2).
 - **one NVIDIA GPU for step 4:** about 28 GB of GPU memory at peak; we used a 48 GB L40S;
 - **an OpenRouter key for the LLM calls,** or another OpenAI-compatible endpoint (see "Bring your own inference and
   compute").
-- **platforms:** tested on macOS (Apple silicon). On Linux, the install and quickstart are checked on Ubuntu in CI,
-  and parts of the pipeline have run on cloud Linux machines; full end-to-end runs on Linux are untested. Windows is
-  untested. Both should work.
+- **platforms:** tested on macOS (Apple silicon). On Linux, the install and quickstart are checked on Ubuntu in CI, and
+  parts of the pipeline have run on cloud Linux machines. Linux and Windows should work but are untested end to end.
 
 **The smoke test:** `code/smoke/smoke.sh` runs every step below on 60 passages and 20 questions, outside the main set.
 `SMOKE.md` lists what it found and what it cost.
@@ -172,7 +171,7 @@ A plain `pip install hipporag==2.0.0a4` fails: the wheel declares `openai==1.91.
 The lock pins the nearest earlier release, 1.91.0, as our runs did.
 
 **No GPU of your own?** `code/modal_retrieval.py` runs the same script on one hosted L40S with Modal (see its header).
-The smoke test used it.
+Install the Modal client first (`pip install modal`) and sign in with `modal setup`. The smoke test used it.
 
     python code/run_retrieval_only.py --questions 2wikimultihopqa.json --corpus 2wikimultihopqa_corpus.json \
         --save-dir runs/ours --openie ours/openie_results_ner_meta-llama_llama-3.3-70b-instruct.json --out runs/ours

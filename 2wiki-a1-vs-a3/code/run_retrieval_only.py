@@ -91,6 +91,20 @@ def pin_provider(order: str, quantization: str | None) -> None:
     Completions.create = pinned
 
 
+def preflight() -> str | None:
+    """Return one line saying what is missing before any work starts, or None when ready."""
+    import importlib.util
+    import os
+
+    if importlib.util.find_spec("hipporag") is None:
+        return ("run_retrieval_only.py: HippoRAG 2.0.0a4 is not installed in this Python; install it as REPRODUCE.md "
+                "step 4 says (the hash-locked files in code/)")
+    if not os.environ.get("OPENAI_API_KEY"):
+        return ("run_retrieval_only.py: set OPENAI_API_KEY to your OpenRouter key (any value for a local server "
+                "with --llm-base-url); see REPRODUCE.md step 4")
+    return None
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--questions", type=Path, required=True)
@@ -110,6 +124,10 @@ def main(argv=None) -> int:
     ap.add_argument("--provider-quantization", default=None,
                     help="OpenRouter only, with --provider-order: require this quantisation (e.g. fp16)")
     a = ap.parse_args(argv)
+    missing = preflight()
+    if missing:
+        print(missing, file=sys.stderr)
+        return 2
     from hipporag import HippoRAG
     from hipporag.utils.config_utils import BaseConfig
 

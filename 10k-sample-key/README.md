@@ -43,7 +43,7 @@ other count on this page was rebuilt and scored again with the changed `demo.py`
 - **Combining the four flows has no public command yet.** `demo.py extract` runs one flow, or the two deep flows
   together (`--flow both`).
 - **No LLM is called.** The pipeline runs GLiNER, a relation model and spaCy on your machine, which downloads about
-  3.2 GB of models on the first run. Two runs give the same graph.
+  3.4 GB of models on the first run. Two runs give the same graph.
 
 ## How to read the table
 
@@ -106,8 +106,9 @@ graph holds, how many does their own sentence support? It covers the **seven fil
 | KGSpin agentic, Llama 3.3 70B | 15 / 52 | 29% | 18–42% |
 | HippoRAG 2, Llama 3.3 70B, predicates mapped | 15 / 56 | 27% | 17–40% |
 
-- **Sample:** 60 edges per pipeline, drawn at random (seed 202612122) from that pipeline's graphs over the seven
-  filings, mixed together with the pipeline hidden. Ambiguous edges (2, 8 and 4) are left out of the counts.
+- **Sample:** 60 edges per pipeline, drawn at random (seed 202612122, the second draw; the first, seed 20261212, is
+  withdrawn, see note 1) from that pipeline's graphs over the seven filings, mixed together with the pipeline hidden.
+  Ambiguous edges (2, 8 and 4) are left out of the counts.
 - **Judging:** each edge against its own source sentence only (up to 1,500 characters), by AI reviewers with a
   written rubric, one pass. Read as direction, not as a benchmark result.
 - **Rules:** `offers` needs a named product, service or brand (drug candidates count, as in the key); direction
@@ -121,7 +122,7 @@ graph holds, how many does their own sentence support? It covers the **seven fil
    competitor list compete with each other, that sentence alone yields 2,278 of KGSpin deterministic's 3,179 edges
    (Axon in total: 2,457). A random draw over all eight filings is therefore mostly that one list: in a first draw of
    50 edges (now withdrawn), 40 of KGSpin deterministic's came from it, all correct, and the pipeline read 90%. That
-   figure describes one list, not the engine, so Axon is reported separately as an outlier and kept out of the table.
+   figure describes one list, not the engine, so Axon is set aside as an outlier and kept out of the table.
    Axon's facts still count in the recall table above.
 2. **The talk (2026-12-09) reported about a third** for both schema pipelines, also outside Axon. That read used a
    different draw and reader, and counted two companies in the same competitor list as wrong. This page counts them

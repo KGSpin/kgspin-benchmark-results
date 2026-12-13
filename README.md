@@ -2,13 +2,15 @@
 
 Results of the KGSpin benchmarks: the method, the numbers and how to read them, the scripts to rebuild them, and one
 published graph. The bundles the runs used are in the `examples/` folder of kgspin-blueprint
-(<https://github.com/kgspin/kgspin-blueprint>): the earlier configuration's byte for byte, and a recompile of the one
-the other rows used (`2wiki-a1-vs-a3/REPRODUCE.md`). Nothing in this repository is needed to build or fit a bundle.
+(<https://github.com/kgspin/kgspin-blueprint>). The earlier configuration's bundle is there exactly as it ran. The
+bundle the other rows used is there as a recompile (`2wiki-a1-vs-a3/REPRODUCE.md`). Nothing in this repository is
+needed to build or fit a bundle.
 
 ## What is in this repository
 
 - `2wiki-a1-vs-a3/`: KGSpin deterministic's graph against HippoRAG 2's own LLM-built graph, on 2WikiMultihopQA
-  retrieval. The headline result.
+  retrieval. The headline result. The folder is named after the benchmark's row labels: A1 is our graph, A3 is
+  HippoRAG 2's own graph.
 - `2wiki-llm-under-schema/`: the same test with KGSpin agentic's graph (an LLM held to the same schema), run once;
   includes the published graph.
 - `10k-sample-key/`: KGSpin deterministic, KGSpin agentic and HippoRAG 2 on eight public 10-K filings, scored against
@@ -24,7 +26,8 @@ the other rows used (`2wiki-a1-vs-a3/REPRODUCE.md`). Nothing in this repository 
 - `PROVING-RUN.md`: one run of the public retrieval and scoring code on the full headline row, which gave the
   published figure.
 - `SMOKE.md`: every step of `REPRODUCE.md` on a small subset, to check that the steps run; its score is not a result.
-- `PLAN.md`: the plan for the LLM row, fixed before its run (a cleaned copy).
+- `PLAN.md`: the plan for the LLM row, fixed before its run. The published copy has internal names and paths
+  removed; nothing it fixed is changed.
 - `design/`: the benchmark's design (the questions, the metric, the comparison system), with each document's sha256.
 - `tables/`: the CSV tables behind the cost, reproducibility and gap numbers.
 - `determinism/`: graph hashes from repeated builds of our deterministic graph (its earlier configuration).
