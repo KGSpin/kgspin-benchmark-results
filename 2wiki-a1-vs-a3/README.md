@@ -23,7 +23,7 @@ LLM-built graph. The questions are the same, and everything after the graph is u
 | `REPRODUCE.md` | the steps to reproduce each row from public software and data, with one known difference (the surname alias) and the one row (85.2) we have not re-run from the public files |
 | `design/README.md` | the benchmark's design (the questions, the metric, the comparison system), with the sha256 of each document |
 | `tables/t1`–`t12` (CSV) | the tables behind the cost, reproducibility and gap numbers, described below |
-| `determinism/a1-graph-hashes.json` | our graph's hashes and set comparisons for the earlier configuration: two builds of the scored engine, and the rebuild on the engine commit the graph was built on (`c6f8c7cc`) |
+| `determinism/a1-graph-hashes.json` | our graph's hashes and set comparisons for the earlier configuration: two builds of the scored engine, and the rebuild on the engine commit the graph was built on (`c6f8c7cc`, in our private history; see `REPRODUCE.md`) |
 | `code/convert_to_openie.py` | converts our merged graph into HippoRAG 2's OpenIE input. It reproduces both scored inputs byte for byte. |
 | `code/run_retrieval_only.py` | HippoRAG 2.0.0a4 index and retrieve with the pinned settings, no answer reading. Endpoint, models and provider pin are options; defaults are our runs' values. Run from this repository in the smoke test, and once in full on the 86.4 row (`PROVING-RUN.md`: Recall@5 86.38, as published). |
 | `code/score_recall.py` | Recall@k and the paired per-question bootstrap |

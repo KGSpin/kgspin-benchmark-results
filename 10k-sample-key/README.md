@@ -10,8 +10,8 @@ count comes from **one run** and varies from run to run.
 | KGSpin agentic | 166 | 31 |
 | HippoRAG 2, its predicates mapped onto the six relations (85 phrases) | 186 | 123 |
 
-The counts for each filing, and the commands to repeat the 8B runs, are in kgspin-examples:
-`extract-demo/docs/ten-k-llm-runs.md`, section "Our runs".
+The counts for each filing of the 8B runs, and the commands to repeat them, are in kgspin-examples:
+`extract-demo/docs/ten-k-llm-runs.md`, section "Our runs". For the 70B runs it gives the totals only.
 
 ## KGSpin deterministic
 

@@ -17,6 +17,7 @@ needed to build or fit a bundle.
   the sample answer key in kgspin-examples; the LLM rows with two models, one run each.
 
 **Where to start:** a folder's `RESULTS.md` (in `2wiki-llm-under-schema/`, its `README.md`), then `METHODOLOGY.md`.
+`10k-sample-key/` has only a `README.md`, which holds its results and method.
 
 **The file names:**
 - `README.md`: the folder's summary, its headline numbers and what each file holds.

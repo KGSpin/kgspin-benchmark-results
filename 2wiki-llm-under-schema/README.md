@@ -20,8 +20,9 @@ seed 20261128, percentile):
 | HippoRAG 2's own graph | 89.4 (87.7 to 91.0) |
 | **LLM-built graph held to our schema (this row)** | **89.8 (88.2 to 91.4)** |
 
-The three comparison rows are recomputed by the same scoring code, which refuses to score unless they come out at
-76.6, 86.4 and 89.4.
+The three comparison rows were recomputed by the same scoring code, which refused to score unless they came out at
+76.6, 86.4 and 89.4. That check was in our private scoring harness; the published `score_recall.py` does not have
+it.
 
 **This row minus each of the others,** paired per question, on the 578:
 
