@@ -21,6 +21,7 @@ CORE_LLM=v0.3.0                                      # ../2wiki-llm-under-schema
                                                      # shown to reproduce under it (METHODOLOGY.md)
 ERRORS=v0.1.0                                        # our run: private 5b244e3a
 INTERFACE=v0.59.0                                    # our run: private f016cb17
+BLUEPRINT=v0.2.1                                     # the bundle, genre and flows read here are byte-identical to v0.1.0
 HF=https://huggingface.co/datasets/osunlp/HippoRAG_2/resolve/5ec05b38deecc3318bb432c69865959c56058990
 ENVV=(KGSPIN_INFERENCE_BACKEND=torch-cpu PYTHONHASHSEED=0 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4)
 cd "$W"
@@ -41,7 +42,7 @@ fetch() { mkdir -p "$1" && git -C "$1" init -q && { git -C "$1" remote add origi
 fetch kgspin-errors kgspin-errors "$ERRORS"
 fetch kgspin-interface kgspin-interface "$INTERFACE"
 fetch kgspin-core kgspin-core "$CORE_DET"
-[ -d kgspin-blueprint ] || git clone -q "$GH/kgspin-blueprint.git" kgspin-blueprint
+fetch kgspin-blueprint kgspin-blueprint "$BLUEPRINT"
 BP="$W/kgspin-blueprint"
 (cd kgspin-core && uv sync -q)
 
