@@ -12,6 +12,12 @@ LLM-built graph. The questions are the same, and everything after the graph is u
 | **ours** | **86.4** |
 | ours, earlier configuration without the title | 85.2 |
 
+**Versions these results were produced with:** kgspin-core `v0.3.0`, kgspin-errors `v0.1.0`, kgspin-interface
+`v0.59.0`; bundles, genre and flows from kgspin-blueprint `v0.1.0` (86.4 row: `twowiki-sr.v6.3.48.compiled.json`,
+sha256 `8bc156ab…`; 85.2 row: `twowiki.v6.3.48.compiled.json`, sha256 `773125b1…`); data: Hugging Face
+`osunlp/HippoRAG_2` at revision `5ec05b38…`; comparison system: HippoRAG 2.0.0a4. Later releases may give slightly
+different results; to reproduce these numbers, use these versions (`REPRODUCE.md`).
+
 `RESULTS.md` has the full results.
 
 ## Files

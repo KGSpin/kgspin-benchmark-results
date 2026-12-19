@@ -1,10 +1,10 @@
 # kgspin-benchmark-results
 
 Results of the KGSpin benchmarks: the method, the numbers and how to read them, the scripts to rebuild them, and one
-published graph. The bundles the runs used are in the `examples/` folder of kgspin-blueprint
-(<https://github.com/kgspin/kgspin-blueprint>). The earlier configuration's bundle is there exactly as it ran. The
-bundle the other rows used is there as a recompile (`2wiki-a1-vs-a3/REPRODUCE.md`). Nothing in this repository is
-needed to build or fit a bundle.
+published graph. The bundles the runs used are in the `examples/` folder of kgspin-blueprint at tag `v0.1.0`
+(<https://github.com/kgspin/kgspin-blueprint/tree/v0.1.0/examples>); its `main` holds later recompiles, not these
+files. The earlier configuration's bundle is there exactly as it ran. The bundle the other rows used is there as a
+recompile (`2wiki-a1-vs-a3/REPRODUCE.md`). Nothing in this repository is needed to build or fit a bundle.
 
 ## What is in this repository
 

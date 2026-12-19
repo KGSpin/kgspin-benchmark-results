@@ -14,6 +14,12 @@ Recall@5 on the 578 non-temporal questions:
 | our graph, earlier configuration without the title | 85.2 |
 | an LLM-built graph held to our schema (one run; `../2wiki-llm-under-schema/`) | 89.8 |
 
+**Versions these results were produced with:** kgspin-core `v0.3.0`, kgspin-errors `v0.1.0`, kgspin-interface
+`v0.59.0`; bundles, genre and flows from kgspin-blueprint `v0.1.0` (86.4 row: `twowiki-sr.v6.3.48.compiled.json`,
+sha256 `8bc156ab…`; 85.2 row: `twowiki.v6.3.48.compiled.json`, sha256 `773125b1…`); data: Hugging Face
+`osunlp/HippoRAG_2` at revision `5ec05b38…`; comparison system: HippoRAG 2.0.0a4. Later releases may give slightly
+different results; to reproduce these numbers, use these versions (`REPRODUCE.md`).
+
 Our graph trails HippoRAG 2's own graph by 3.0 points at Recall@5. In the paired bootstrap below, the interval is
 −4.8 to −1.3, so it excludes zero.
 
@@ -235,7 +241,8 @@ and passages matched by chunk id.
     578 (scored 85.16); the difference comes from the fact filter's fresh calls.
 - **The title configuration's input:** `code/convert_to_openie.py` rebuilds it byte for byte from the engine's saved
   outputs (sha256 `951dff55…4950`, 22,220 triples).
-- **The shipped bundle:** the bundle that ships (v8b-sr, `twowiki-sr.v6.3.48.compiled.json`, sha256 `8bc156ab…`) is a
+- **The published bundle:** the bundle published at kgspin-blueprint tag `v0.1.0` (v8b-sr,
+  `twowiki-sr.v6.3.48.compiled.json`, sha256 `8bc156ab…`) is a
   recompile of the benchmarked one (`eec4d2be…`). The two gave identical graphs, in both pipelines, on all 851 2Wiki
   training passages we checked them on.
 - **Not measured:** a second full build of the title configuration on the 6,119 passages.
