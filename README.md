@@ -40,3 +40,6 @@ kgspin-examples (eight public filings, 496 facts). The talk's results on its own
 
 **Licences:** code and text are Apache-2.0 (`LICENSE`; Copyright 2026 Pireno, LLC; credits in `NOTICE`). The
 published graph in `2wiki-llm-under-schema/graph/` is CC BY-SA 4.0 (its `LICENSE-graph.md`). Security: `SECURITY.md`.
+
+This project is built with AI-assisted development, using an
+[agentic workflow template](https://github.com/apireno/agent-workflow-template).
